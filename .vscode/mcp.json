@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"my-mcp-server-dataverse": {
+			"url": "https://orgea1aa59f.crm4.dynamics.com/api/mcp",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}

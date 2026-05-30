@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "appId": "cb177d4b-8fbc-4d55-b9ce-08b400dfc129",
+  "appDisplayName": "VibeApp",
+  "region": "prod",
+  "environmentId": "2e922e8b-0f15-e4cf-8897-f4febef6e040",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "accounts": {
+          "entitySetName": "accounts",
+          "logicalName": "account"
+        },
+        "timesheets": {
+          "entitySetName": "vibe_timesheets",
+          "logicalName": "vibe_timesheet"
+        },
+        "timeentrys": {
+          "entitySetName": "vibe_timeentries",
+          "logicalName": "vibe_timeentry"
+        },
+        "users": {
+          "entitySetName": "systemusers",
+          "logicalName": "systemuser"
+        },
+        "contacts": {
+          "entitySetName": "contacts",
+          "logicalName": "contact"
+        }
+      },
+      "environmentVariableName": ""
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "DataverseMcp": {
+      "type": "http",
+      "url": "https://orgea1aa59f.crm4.dynamics.com/api/mcp"
+    }
+  }
+}
